@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Cover for PayNexa project">
+  <defs>
+    <linearGradient id="paynexa-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27ae60"/>
+      <stop offset="1" stop-color="#229954"/>
+    </linearGradient>
+    <linearGradient id="paynexa-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#52be80"/>
+      <stop offset="1" stop-color="#7dcea0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#paynexa-bg)"/>
+  
+  <!-- Payment card icon -->
+  <rect x="450" y="240" width="300" height="180" rx="15" fill="#fff" opacity="0.15"/>
+  <rect x="470" y="260" width="260" height="140" rx="10" fill="none" stroke="url(#paynexa-accent)" stroke-width="3"/>
+  
+  <!-- Card chip -->
+  <rect x="500" y="290" width="50" height="40" rx="5" fill="#7dcea0" opacity="0.8"/>
+  <line x1="510" y1="300" x2="540" y2="300" stroke="#27ae60" stroke-width="2"/>
+  <line x1="510" y1="310" x2="540" y2="310" stroke="#27ae60" stroke-width="2"/>
+  <line x1="510" y1="320" x2="540" y2="320" stroke="#27ae60" stroke-width="2"/>
+  
+  <!-- Card contactless payment waves -->
+  <path d="M 620 300 Q 630 310 620 320" fill="none" stroke="#7dcea0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 640 290 Q 655 310 640 330" fill="none" stroke="#7dcea0" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 660 280 Q 680 310 660 340" fill="none" stroke="#7dcea0" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+  
+  <!-- Microservices nodes connection -->
+  <circle cx="520" cy="360" r="6" fill="#a9dfbf"/>
+  <circle cx="560" cy="360" r="6" fill="#a9dfbf"/>
+  <circle cx="600" cy="360" r="6" fill="#a9dfbf"/>
+  <circle cx="640" cy="360" r="6" fill="#a9dfbf"/>
+  <circle cx="680" cy="360" r="6" fill="#a9dfbf"/>
+  
+  <line x1="520" y1="360" x2="560" y2="360" stroke="#a9dfbf" stroke-width="1.5"/>
+  <line x1="560" y1="360" x2="600" y2="360" stroke="#a9dfbf" stroke-width="1.5"/>
+  <line x1="600" y1="360" x2="640" y2="360" stroke="#a9dfbf" stroke-width="1.5"/>
+  <line x1="640" y1="360" x2="680" y2="360" stroke="#a9dfbf" stroke-width="1.5"/>
+  
+  <text x="600" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#fff">PayNexa</text>
+  <text x="600" y="540" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2" fill="#a9dfbf">Digital Payment Platform</text>
+  <text x="600" y="590" text-anchor="middle" font-family="monospace" font-size="16" fill="#7dcea0">Java • Kotlin • Microservices</text>
+</svg>
