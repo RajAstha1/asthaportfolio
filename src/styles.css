@@ -399,6 +399,21 @@ main:focus { outline: none; }
     max-width: 100vw;
   }
   
+  /* Window body content must be visible */
+  .lite-desktop .win__body {
+    display: block !important;
+    overflow: auto !important;
+    visibility: visible !important;
+  }
+  
+  /* Document content visibility */
+  .lite-desktop .doc,
+  .lite-desktop .fx {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  
   /* Better mobile document viewing */
   .lite-desktop .doc {
     padding: 1.5rem 1rem 3rem;
@@ -406,6 +421,29 @@ main:focus { outline: none; }
   
   .lite-desktop .doc__title {
     font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+  
+  .lite-desktop .doc__facts,
+  .lite-desktop .doc__timeline,
+  .lite-desktop .doc__chips,
+  .lite-desktop .doc__list {
+    display: grid !important;
+    visibility: visible !important;
+  }
+  
+  .lite-desktop .doc__timeline,
+  .lite-desktop .doc__list {
+    display: block !important;
+  }
+  
+  /* File explorer visibility */
+  .lite-desktop .fx__main {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  
+  .lite-desktop .fx__items {
+    display: grid !important;
   }
   
   /* Improve board spacing on mobile */

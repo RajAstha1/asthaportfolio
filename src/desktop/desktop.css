@@ -1080,26 +1080,81 @@
     min-height: auto;
   }
   
-  /* Mobile window positioning */
+  /* Mobile window positioning and content visibility */
   .win {
     max-width: calc(100vw - 20px);
     max-height: calc(100vh - 100px);
+  }
+  
+  .win__body {
+    overflow: auto !important;
+    display: block !important;
+    visibility: visible !important;
+  }
+  
+  /* Document content visibility */
+  .doc {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  
+  .doc * {
+    visibility: visible !important;
+  }
+  
+  /* File explorer content visibility */
+  .fx {
+    display: flex !important;
+    visibility: visible !important;
+  }
+  
+  .fx__main {
+    display: flex !important;
+    flex-direction: column !important;
+    visibility: visible !important;
+  }
+  
+  .fx__items {
+    display: grid !important;
+    visibility: visible !important;
+    min-height: 200px !important;
+  }
+  
+  .fx__item {
+    display: flex !important;
+    visibility: visible !important;
   }
   
   /* Better table/grid visibility on mobile */
   .doc__facts {
     grid-template-columns: 1fr;
     gap: 1rem;
+    display: grid !important;
   }
   
   .doc__timeline {
     font-size: 13px;
+    display: block !important;
   }
   
   .doc__timeline li {
     grid-template-columns: 1fr;
     gap: 4px;
     padding: 12px 0;
+    display: grid !important;
+  }
+  
+  .doc__chips {
+    display: flex !important;
+  }
+  
+  .doc__list {
+    display: block !important;
+  }
+  
+  .doc__list li {
+    display: block !important;
   }
   
   /* Ensure dock doesn't overlap content */
