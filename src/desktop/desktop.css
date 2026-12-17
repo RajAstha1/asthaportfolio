@@ -1034,3 +1034,85 @@
     height: 36px;
   }
 }
+
+/* Additional mobile viewport optimizations */
+@media (max-width: 819px) {
+  .dsk {
+    font-size: 13px;
+  }
+  
+  .menubar {
+    height: 44px;
+    padding: 0 12px;
+  }
+  
+  .menubar__btn {
+    min-height: 36px;
+    font-size: 12px;
+  }
+  
+  .dsk__surface {
+    padding: 12px 10px 90px;
+  }
+  
+  /* Ensure content is scrollable */
+  .dsk {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Mobile window positioning */
+  .win {
+    max-width: calc(100vw - 20px);
+    max-height: calc(100vh - 100px);
+  }
+  
+  /* Better table/grid visibility on mobile */
+  .doc__facts {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .doc__timeline {
+    font-size: 13px;
+  }
+  
+  .doc__timeline li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 12px 0;
+  }
+  
+  /* Ensure dock doesn't overlap content */
+  .dsk__surface {
+    padding-bottom: 100px;
+  }
+}
+
+/* Touch-friendly interactive elements */
+@media (pointer: coarse) and (max-width: 819px) {
+  .dicon {
+    min-width: 100px;
+    padding: 10px 6px 8px;
+  }
+  
+  .polaroid {
+    padding: 8px 8px 10px;
+  }
+  
+  .fx__item {
+    min-height: 48px;
+  }
+  
+  .doc__chips li {
+    min-height: 36px;
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+  
+  .dbtn {
+    min-height: 48px;
+    font-size: 14px;
+    padding: 0 18px;
+  }
+}

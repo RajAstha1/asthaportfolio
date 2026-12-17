@@ -300,6 +300,115 @@ main:focus { outline: none; }
   }
 }
 
+/* Mobile lite-desktop mode optimization */
+.lite-desktop {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.lite-desktop .dsk {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+@media (max-width: 819px) {
+  .lite-desktop .menubar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .lite-desktop .dsk__surface {
+    min-height: calc(100vh - 32px);
+    min-height: calc(100dvh - 32px);
+  }
+  
+  .lite-desktop .dock {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  
+  /* Ensure windows fill mobile screen properly */
+  .lite-desktop .win {
+    max-width: 100vw;
+  }
+  
+  /* Better mobile document viewing */
+  .lite-desktop .doc {
+    padding: 1.5rem 1rem 3rem;
+  }
+  
+  .lite-desktop .doc__title {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+  
+  /* Improve board spacing on mobile */
+  .lite-desktop .board {
+    padding: 12px 16px 14px;
+  }
+  
+  .lite-desktop .board__title {
+    font-size: 11px;
+    margin: 0 0 10px;
+  }
+}
+
+@media (max-width: 599px) {
+  .lite-desktop .menubar {
+    height: 44px;
+    padding: 0 12px;
+  }
+  
+  .lite-desktop .menubar__btn {
+    min-height: 36px;
+    padding: 1px 12px;
+    font-size: 13px;
+  }
+  
+  .lite-desktop .dsk__surface {
+    padding: 12px 10px 80px;
+  }
+  
+  .lite-desktop .polaroids {
+    padding: 8px 4px 12px;
+    gap: 12px;
+  }
+  
+  .lite-desktop .polaroid {
+    width: 120px;
+  }
+  
+  .lite-desktop .polaroid img {
+    width: 106px;
+    height: 68px;
+  }
+  
+  /* Mobile dock optimization */
+  .lite-desktop .dock {
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    padding: 6px 8px;
+  }
+  
+  .lite-desktop .dock__item {
+    width: 44px;
+    height: 54px;
+  }
+  
+  .lite-desktop .dock__tile {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+  
+  /* Theme selector for mobile */
+  .lite-desktop .dtheme__dot {
+    width: 18px;
+    height: 18px;
+  }
+}
+
 /* Tablet optimization */
 @media (min-width: 600px) and (max-width: 1024px) {
   .hero {
