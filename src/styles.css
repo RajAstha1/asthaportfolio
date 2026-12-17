@@ -169,6 +169,151 @@ main:focus { outline: none; }
 /* ---------- Responsive ---------- */
 @media (max-width: 819px) {
   .case { padding-top: calc(var(--nav-h) + 4rem); }
+  
+  /* Hero adjustments for mobile */
+  .hero {
+    max-width: 90vw;
+    top: calc(var(--nav-h) + 15vh);
+    left: 1.5rem;
+  }
+  
+  .hero__headline {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+  }
+  
+  .hero__cue {
+    top: calc(100vh - var(--nav-h) - 15vh - 5rem);
+  }
+  
+  /* Mobile buttons */
+  .btn {
+    min-height: 44px;
+    font-size: 0.875rem;
+    padding: 0.65rem 1.25rem;
+  }
+  
+  /* Studio and controls repositioning */
+  .studio,
+  .bird-sound,
+  .bird-hint {
+    bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --pad: 1.25rem;
+  }
+  
+  /* Mobile hero adjustments */
+  .hero {
+    max-width: calc(100vw - 3rem);
+    top: calc(var(--nav-h) + 12vh);
+  }
+  
+  .hero__headline {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    margin: 0 0 0.75rem;
+  }
+  
+  .hero__support {
+    font-size: 0.95rem;
+    margin: 0 0 1.5rem;
+  }
+  
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .hero__cue {
+    display: none;
+  }
+  
+  /* Mobile case study layout */
+  .case {
+    padding: calc(var(--nav-h) + 2rem) 1.25rem 4rem;
+  }
+  
+  .case h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+  
+  .case__lead {
+    font-size: 1.125rem;
+  }
+  
+  .case__facts {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  /* Mobile studio panel */
+  .studio__panel {
+    width: calc(100vw - 2rem);
+    right: -0.5rem;
+  }
+  
+  /* Touch-friendly controls */
+  .studio__trigger,
+  .bird-sound__btn {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .bird-hint__btn {
+    min-height: 48px;
+    padding: 0 1.25rem 0 1rem;
+  }
+}
+
+/* Landscape mobile phones */
+@media (max-width: 819px) and (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    top: calc(var(--nav-h) + 5vh);
+    max-width: 50vw;
+  }
+  
+  .hero__headline {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin: 0 0 0.5rem;
+  }
+  
+  .hero__support {
+    font-size: 0.9rem;
+    margin: 0 0 1rem;
+  }
+  
+  .hero__cue {
+    display: none;
+  }
+  
+  .studio,
+  .bird-sound {
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Tablet optimization */
+@media (min-width: 600px) and (max-width: 1024px) {
+  .hero {
+    max-width: 55vw;
+  }
+  
+  .hero__headline {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+  }
+  
+  .case {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

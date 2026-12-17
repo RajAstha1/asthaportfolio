@@ -1,7 +1,7 @@
 // All site copy lives here. Items marked PLACEHOLDER must be replaced with real information.
 export const site = {
-  name: '[Your Name]', // PLACEHOLDER
-  role: '[Your role, e.g. Designer & Developer]', // PLACEHOLDER
+  name: 'Astha Raj',
+  role: 'Software Engineer & Backend Developer',
   hero: {
     greeting: "Hi, I'm",
     headline: 'I make ideas feel real.',
