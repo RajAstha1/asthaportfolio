@@ -147,7 +147,17 @@ main:focus { outline: none; }
   background: #f4efe6; will-change: transform, opacity; overflow: hidden;
 }
 /* Page shown instead of the 3D journey on phones, with reduced motion, or without WebGL */
-.lite-desktop { height: 100vh; height: 100dvh; }
+.lite-desktop { 
+  height: 100vh; 
+  height: 100dvh; 
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.lite-desktop .dsk {
+  height: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
 .prose { max-width: 40rem; color: var(--ink-soft); }
 .notice { background: #fff3cf; border-left: 4px solid var(--accent); padding: 0.75rem 1rem; max-width: 40rem; font-size: var(--step--1); }
 
@@ -304,11 +314,26 @@ main:focus { outline: none; }
 .lite-desktop {
   min-height: 100vh;
   min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
 
 .lite-desktop .dsk {
   min-height: 100vh;
   min-height: 100dvh;
+  flex: 1;
+}
+
+.lite-desktop .dsk__surface {
+  display: grid !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.lite-desktop .board {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
 }
 
 @media (max-width: 819px) {

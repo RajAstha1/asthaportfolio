@@ -949,6 +949,10 @@
     grid-template-areas: 'folders' 'important' 'notes' 'pinned';
     padding: 14px 14px 96px;
     gap: 14px;
+    display: grid !important;
+  }
+  .board {
+    display: block !important;
   }
   .dicon {
     width: 30%;
