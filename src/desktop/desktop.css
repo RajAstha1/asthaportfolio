@@ -1048,6 +1048,20 @@
     -webkit-overflow-scrolling: touch;
   }
   
+  /* Force mobile layout on media query as well as container query */
+  .dsk__surface {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: 'folders' 'important' 'notes' 'pinned' !important;
+    padding: 14px 14px 96px !important;
+    gap: 14px !important;
+    display: grid !important;
+  }
+  
+  .board {
+    display: block !important;
+    min-height: 100px !important;
+  }
+  
   .menubar {
     height: 44px;
     padding: 0 12px;
@@ -1059,11 +1073,6 @@
   .menubar__btn {
     min-height: 36px;
     font-size: 12px;
-  }
-  
-  .dsk__surface {
-    padding: 12px 10px 90px;
-    overflow: visible;
   }
   
   /* Ensure content is scrollable */
