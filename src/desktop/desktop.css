@@ -1197,3 +1197,216 @@
     padding: 0 18px;
   }
 }
+
+/* Very small phones (320px - 480px) */
+@media (max-width: 480px) {
+  .dsk {
+    font-size: 12px;
+  }
+  
+  .menubar {
+    height: 48px;
+    padding: 0 10px;
+    gap: 8px;
+  }
+  
+  .menubar__name {
+    font-size: 12px;
+  }
+  
+  .menubar__btn {
+    padding: 1px 8px;
+    font-size: 11px;
+  }
+  
+  .dsk__surface {
+    padding: 10px 8px 85px !important;
+    gap: 12px !important;
+  }
+  
+  .board {
+    padding: 10px 12px !important;
+    min-height: 120px !important;
+  }
+  
+  .board__title {
+    font-size: 10px !important;
+  }
+  
+  .dicon {
+    width: 90px;
+    min-width: 85px;
+  }
+  
+  .dicon__paper {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .polaroid {
+    width: 110px;
+  }
+  
+  .polaroid img {
+    width: 96px;
+    height: 62px;
+  }
+  
+  .dock {
+    padding: 5px 6px;
+  }
+  
+  .dock__item {
+    width: 42px;
+    height: 50px;
+  }
+  
+  .dock__tile {
+    width: 38px;
+    height: 38px;
+  }
+  
+  .doc {
+    padding: 1rem 0.75rem 2.5rem;
+    font-size: 13px;
+  }
+  
+  .doc__title {
+    font-size: 22px;
+  }
+  
+  .win {
+    max-width: 100vw !important;
+    border-radius: 0;
+  }
+}
+
+/* Small phones (481px - 667px) */
+@media (min-width: 481px) and (max-width: 667px) {
+  .dsk {
+    font-size: 13px;
+  }
+  
+  .dsk__surface {
+    padding: 12px 10px 90px !important;
+  }
+  
+  .board {
+    padding: 12px 14px !important;
+  }
+  
+  .doc {
+    padding: 1.25rem 1rem 3rem;
+  }
+}
+
+/* Medium phones / Small tablets (668px - 819px) */
+@media (min-width: 668px) and (max-width: 819px) {
+  .dsk__surface {
+    padding: 14px 12px 95px !important;
+  }
+  
+  .dicon {
+    width: 110px;
+  }
+  
+  .polaroid {
+    width: 130px;
+  }
+  
+  .doc {
+    padding: 1.5rem 1.25rem 3.5rem;
+  }
+}
+
+/* Tablets portrait (820px - 1024px) */
+@media (min-width: 820px) and (max-width: 1024px) {
+  .dsk__surface {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    padding: 20px 24px 100px;
+  }
+  
+  .dicon {
+    width: 115px;
+  }
+  
+  .doc {
+    max-width: 600px;
+    padding: 2rem 2rem 4rem;
+  }
+  
+  .fx__side {
+    width: 150px;
+  }
+}
+
+/* Tablets landscape (1025px - 1366px) */
+@media (min-width: 1025px) and (max-width: 1366px) {
+  .dsk__surface {
+    padding: 22px 26px 106px;
+  }
+  
+  .doc {
+    max-width: 640px;
+  }
+}
+
+/* Large screens (1367px+) */
+@media (min-width: 1367px) {
+  .dsk__surface {
+    padding: 24px 32px 110px;
+  }
+  
+  .doc {
+    max-width: 700px;
+    font-size: 15px;
+  }
+  
+  .doc__title {
+    font-size: 36px;
+  }
+}
+
+/* Landscape orientation for all devices */
+@media (orientation: landscape) and (max-height: 500px) {
+  .dsk__surface {
+    padding-top: 10px;
+    padding-bottom: 80px;
+  }
+  
+  .board {
+    padding: 10px 14px 12px;
+  }
+  
+  .dock {
+    padding: 4px 8px;
+    bottom: 8px;
+  }
+}
+
+/* Ultra-wide screens (21:9 and wider) */
+@media (min-aspect-ratio: 21/9) {
+  .dsk__surface {
+    max-width: 1800px;
+    margin: 0 auto;
+  }
+}
+
+/* Print styles */
+@media print {
+  .menubar,
+  .dock,
+  .dtheme,
+  .win__ctl {
+    display: none !important;
+  }
+  
+  .dsk__surface {
+    padding: 0;
+  }
+  
+  .doc {
+    max-width: 100%;
+    padding: 0;
+  }
+}
