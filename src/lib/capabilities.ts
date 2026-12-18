@@ -16,8 +16,13 @@ const webgl = typeof document !== 'undefined' ? hasWebGL() : false
 function compute(): ExperienceMode {
   if (!webgl) return 'lite'
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return 'lite'
-  if (window.matchMedia('(max-width: 819px)').matches) return 'lite'
-  if (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 4) return 'lite'
+  // Allow 3D on mobile devices with capable hardware
+  // Only disable on very small screens or low-end devices
+  if (window.matchMedia('(max-width: 480px)').matches) {
+    // On very small screens (phones in portrait), check hardware
+    if (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 4) return 'lite'
+  }
+  if (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 2) return 'lite'
   return 'full'
 }
 
@@ -29,7 +34,7 @@ export function useExperienceMode(): ExperienceMode {
   useEffect(() => {
     const queries = [
       window.matchMedia('(prefers-reduced-motion: reduce)'),
-      window.matchMedia('(max-width: 819px)'),
+      window.matchMedia('(max-width: 480px)'),
     ]
     const update = () => setMode(compute())
     queries.forEach((q) => q.addEventListener('change', update))
